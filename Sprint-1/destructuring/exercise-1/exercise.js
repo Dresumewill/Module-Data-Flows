@@ -1,7 +1,7 @@
 const personOne = {
-  name: "Popeye",
-  age: 34,
-  favouriteFood: "Spinach",
+  name: "Ifeyinwa",
+  age: 37,
+  favouriteFood: "Pounded yam and egusi soup",
 };
 
 // Update the parameter to this function to make it work.
