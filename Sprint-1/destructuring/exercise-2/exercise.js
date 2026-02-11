@@ -80,3 +80,14 @@ console.log("Gryffindor");
 Gryffindor.forEach(({firstName, lastName}) => {
   console.log(`${firstName} ${lastName}`);
 })
+
+// ## Task 2
+const teachersWithPets = hogwarts.filter(({ occupation, pet}) => 
+occupation === "Teacher" && pet !== null
+);
+
+console.log("teachersWithPets");
+
+teachersWithPets.forEach(({ firstName, lastName }) => {
+  console.log(`${firstName} ${lastName}`);
+})
