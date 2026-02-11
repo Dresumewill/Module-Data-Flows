@@ -70,3 +70,13 @@ let hogwarts = [
     occupation: "Teacher",
   },
 ];
+
+// ## Task 1
+const Gryffindor = hogwarts.filter(({ firstName, lastName, house}) => 
+house === "Gryffindor")
+
+console.log("Gryffindor");
+
+Gryffindor.forEach(({firstName, lastName}) => {
+  console.log(`${firstName} ${lastName}`);
+})
